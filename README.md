@@ -2,7 +2,7 @@
 
 > A bot that posts a set message in a chosen channel every day at the time you pick, such as daily announcements or rules reminders. Everything is managed with slash commands, and schedules are saved to a file so they survive restarts.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/scheduled-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/scheduled_bot.zip)
+[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/scheduled-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/scheduled-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
