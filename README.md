@@ -8,6 +8,14 @@
 **Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Scheduler` `Automation`
 
+## 🚀 Setup
+1. Download the project and extract it, then install Node.js 18 or newer
+2. Create a bot in the Discord Developer Portal and copy the token and Application ID (CLIENT_ID)
+3. Copy `.env.example` to `.env`, set DISCORD_TOKEN and CLIENT_ID, and adjust TIMEZONE for your region
+4. Invite the bot with the `bot` and `applications.commands` scopes and give it permission to send messages in the channels
+5. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
+6. Use `/schedule` to add a message, `/schedules` to list them and `/unschedule` to remove one
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً من Discord Developer Portal وانسخ التوكن و Application ID (CLIENT_ID)
