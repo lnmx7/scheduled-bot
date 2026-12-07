@@ -2,7 +2,7 @@
 
 > A bot that posts a set message in a chosen channel every day at the time you pick, such as daily announcements or rules reminders. Everything is managed with slash commands, and schedules are saved to a file so they survive restarts.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/scheduled-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/scheduled-bot/archive/refs/heads/main.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/scheduled-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/scheduled-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -38,6 +38,6 @@ node index.js
 بوت ينشر رسالة معينة في روم محدد كل يوم في الوقت اللي تحدده، مثل الإعلانات اليومية أو تذكير القوانين. كل شي يتم من أوامر سلاش، والجدولة محفوظة في ملف فلا تضيع عند إعادة التشغيل. مناسب للسيرفرات اللي تحتاج نشر منتظم بدون تدخل يدوي.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/scheduled-bot/releases)
